@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <br />
+    <div class="parent">
+      <div class="form">
+        <div class="input-group">
+          <input type="text" placeholder="Name" class="inp" id="name" />
+          <input type="text" placeholder="Inch" class="inp" id="inch" />
+          <input type="text" placeholder="Memory" class="inp" id="memory" />
+          <input type="text" placeholder="SSD ГБ" class="inp" id="ssd" />
+          <input type="text" placeholder="СPU" class="inp" id="gpu" />
+          <input type="text" placeholder="cycle" class="inp" id="cycle" />
+          <input type="text" placeholder="price" class="inp" id="price" />
+        </div>
+        <button onclick="postData()" class="btn">Add Device</button>
+      </div>
+      <br />
+      <br />
+      <br />
+      <div class="notebook">
+        <div id="list"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
